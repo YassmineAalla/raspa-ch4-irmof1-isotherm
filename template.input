@@ -1,0 +1,23 @@
+SimulationType                MonteCarlo
+NumberOfCycles                20000
+NumberOfInitializationCycles  10000
+PrintEvery                    1000
+
+Forcefield                    ExampleMOFsForceField
+CutOffVDW                     12.8
+ChargeMethod                  None
+UseChargesFromCIFFile         no
+
+Framework                     0
+FrameworkName                 IRMOF-1
+UnitCells                     1 1 1
+HeliumVoidFraction            0.806
+ExternalTemperature           298.0
+ExternalPressure              3.5e6
+
+Component 0 MoleculeName             methane
+            MoleculeDefinition       ExampleDefinitions
+            TranslationProbability   0.5
+            ReinsertionProbability   0.5
+            SwapProbability          1.0
+            CreateNumberOfMolecules  0

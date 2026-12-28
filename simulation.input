@@ -1,0 +1,17 @@
+SimulationType                MonteCarlo
+NumberOfCycles                20000
+PrintEvery                    5000
+PrintPropertiesEvery          5000
+
+Forcefield                    ExampleMOFsForceField
+CutOffVDW                     12.8
+
+Framework                     0
+FrameworkName                 IRMOF-1
+UnitCells                     1 1 1
+ExternalTemperature           298.0
+
+Component 0 MoleculeName             helium
+            MoleculeDefinition       ExampleDefinitions
+            WidomProbability         1.0
+            CreateNumberOfMolecules  0

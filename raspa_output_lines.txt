@@ -1,0 +1,32 @@
+Lines copied from the RASPA2 output files (Output/System_0/*.data).
+
+== Helium, 298 K
+[helium] Average Widom Rosenbluth-weight:   0.806472 +/- 0.000615 [-]
+
+== CH4, 5 bar
+Average loading absolute [cm^3 (STP)/cm^3 framework]        26.5672860622 +/-       0.5401515011 [-]
+Average loading excess [cm^3 (STP)/cm^3 framework]          22.8809745603 +/-       0.5401515011 [-]
+
+== CH4, 10 bar
+Average loading absolute [cm^3 (STP)/cm^3 framework]        51.0391719553 +/-       1.1519195786 [-]
+Average loading excess [cm^3 (STP)/cm^3 framework]          43.5847410436 +/-       1.1519195786 [-]
+
+== CH4, 20 bar
+Average loading absolute [cm^3 (STP)/cm^3 framework]        97.5007220567 +/-       0.8138068495 [-]
+Average loading excess [cm^3 (STP)/cm^3 framework]          82.2629333447 +/-       0.8138068495 [-]
+
+== CH4, 35 bar
+Average loading absolute [molecules/unit cell]              70.0602500000 +/-       0.7041349787 [-]
+Average loading absolute [mol/kg framework]                 11.3737107533 +/-       0.1143105767 [-]
+Average loading absolute [milligram/gram framework]        182.4622998116 +/-       1.8338228538 [-]
+Average loading absolute [cm^3 (STP)/gr framework]         254.9300769849 +/-       2.5621544932 [-]
+Average loading absolute [cm^3 (STP)/cm^3 framework]       151.2744187624 +/-       1.5203715322 [-]
+Average loading excess [molecules/unit cell]                57.3108137748 +/-       0.7041349787 [-]
+Average loading excess [mol/kg framework]                    9.3039436615 +/-       0.1143105767 [-]
+Average loading excess [milligram/gram framework]          149.2581440321 +/-       1.8338228538 [-]
+Average loading excess [cm^3 (STP)/gr framework]           208.5383675862 +/-       2.5621544932 [-]
+Average loading excess [cm^3 (STP)/cm^3 framework]         123.7457765649 +/-       1.5203715322 [-]
+
+== CH4, 50 bar
+Average loading absolute [cm^3 (STP)/cm^3 framework]       187.1723839117 +/-       1.2317389744 [-]
+Average loading excess [cm^3 (STP)/cm^3 framework]         146.6385266100 +/-       1.2317389744 [-]

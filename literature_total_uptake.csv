@@ -1,0 +1,5 @@
+pressure_bar,temperature_C,total_cm3STP_cm3,total_cm3STP_g,source
+36.5,25,168,271,"Mason et al. 2014, Table 2, ref. 23a therein"
+35,25,150,241,"Mason et al. 2014, Table 2, their own measurement"
+36,27,143,230,"Mason et al. 2014, Table 2, ref. 39 therein"
+35,25,138,223,"Mason et al. 2014, Table 2, ref. 46d therein"
